@@ -1,0 +1,237 @@
+{
+ "title": "The Store",
+ "takes": [
+  {
+   "take": "T01_cold_open",
+   "lines": [
+    {
+     "id": 1,
+     "text": "Memphis, Tennessee. 1916.",
+     "spoken": "Memphis, Tennessee. Nineteen sixteen.",
+     "hero": "the date set big on a yellow block; then the pin on Memphis",
+     "typed": "1916 · MEMPHIS, TENN."
+    },
+    {
+     "id": 2,
+     "text": "A grocer named Clarence Saunders opens a store where no clerk fetches your goods.",
+     "spoken": "A grocer named Clarence Saunders opens a store where no clerk fetches your goods.",
+     "hero": "the Piggly Wiggly store photo lands; red name bar",
+     "typed": "CLARENCE SAUNDERS"
+    },
+    {
+     "id": 3,
+     "text": "Shoppers take a basket, walk the aisles, and choose for themselves.",
+     "spoken": "Shoppers take a basket, walk the aisles, and choose for themselves.",
+     "hero": "pen circle on the shelves in the photo",
+     "typed": ""
+    },
+    {
+     "id": 4,
+     "text": "It sounds ordinary now. It took thousands of years to get here.",
+     "spoken": "It sounds ordinary now. It took thousands of years to get here.",
+     "hero": "pull back; title THE STORE after the line",
+     "typed": "title THE STORE",
+     "gap_after": 1.2
+    }
+   ]
+  },
+  {
+   "take": "T02_markets",
+   "lines": [
+    {
+     "id": 5,
+     "text": "The story starts in Rome, around the year 110.",
+     "spoken": "The story starts in Rome, around the year one hundred and ten.",
+     "hero": "string races across the map to Rome; Trajan's Market photo",
+     "typed": "ROME · AROUND 110 AD"
+    },
+    {
+     "id": 6,
+     "text": "Emperor Trajan's market held about 150 shops and offices, in curving halls of brick.",
+     "spoken": "Emperor Trajan's market held about a hundred and fifty shops and offices, in curving halls of brick.",
+     "hero": "counter rolls to 150",
+     "typed": "150 · TRAJAN'S MARKET"
+    },
+    {
+     "id": 7,
+     "text": "Some call it the world's first shopping mall.",
+     "spoken": "Some call it the world's first shopping mall.",
+     "hero": "pen ellipse round the arcades",
+     "typed": ""
+    },
+    {
+     "id": 8,
+     "text": "In 1455, the Ottomans began a covered market in Istanbul.",
+     "spoken": "In fourteen fifty-five, the Ottomans began a covered market in Istanbul.",
+     "hero": "string to Istanbul; Grand Bazaar photo",
+     "typed": "ISTANBUL · 1455"
+    },
+    {
+     "id": 9,
+     "text": "The Grand Bazaar grew to about four thousand shops. It still trades today.",
+     "spoken": "The Grand Bazaar grew to about four thousand shops. It still trades today.",
+     "hero": "counter rolls to 4,000",
+     "typed": "4,000 SHOPS",
+     "gap_after": 0.9
+    }
+   ]
+  },
+  {
+   "take": "T03_paris_catalogue",
+   "lines": [
+    {
+     "id": 10,
+     "text": "In 1852, a Paris shopkeeper named Aristide Boucicaut rewrote the rules.",
+     "spoken": "In eighteen fifty-two, a Paris shopkeeper named Aristide Boucicaut rewrote the rules.",
+     "hero": "string to Paris; Boucicaut portrait with name bar",
+     "typed": "PARIS · ARISTIDE BOUCICAUT"
+    },
+    {
+     "id": 11,
+     "text": "At Le Bon Marché, every price was fixed and marked. No haggling.",
+     "spoken": "At Le Bon Marché, every price was fixed and marked. No haggling.",
+     "hero": "the Bon Marché engraving; stamp FIXED PRICES on 'haggling'",
+     "typed": "stamp FIXED PRICES"
+    },
+    {
+     "id": 12,
+     "text": "Anyone could walk in just to look. The department store was born.",
+     "spoken": "Anyone could walk in just to look. The department store was born.",
+     "hero": "highlight on the engraving's crowd",
+     "typed": ""
+    },
+    {
+     "id": 13,
+     "text": "Twenty years later, in Chicago, Aaron Montgomery Ward mailed a single sheet listing 163 items.",
+     "spoken": "Twenty years later, in Chicago, Aaron Montgomery Ward mailed a single sheet listing a hundred and sixty-three items.",
+     "hero": "Route across the Atlantic to Chicago; counter 163",
+     "typed": "CHICAGO · 1872 · 163 ITEMS"
+    },
+    {
+     "id": 14,
+     "text": "The mail-order catalogue carried the store to every farmhouse with a mailbox.",
+     "spoken": "The mail-order catalogue carried the store to every farmhouse with a mailbox.",
+     "hero": "the Sears catalogue cover",
+     "typed": "",
+     "gap_after": 0.9
+    }
+   ]
+  },
+  {
+   "take": "T04_self_service",
+   "lines": [
+    {
+     "id": 15,
+     "text": "Then, in Memphis, Saunders let the customer do the choosing. In 1917, he patented it.",
+     "spoken": "Then, in Memphis, Saunders let the customer do the choosing. In nineteen seventeen, he patented it.",
+     "hero": "back to the cold-open cluster; the patent drawing",
+     "typed": "patent label U.S. PATENT 1,242,872 · 1917"
+    },
+    {
+     "id": 16,
+     "text": "In 1937, an Oklahoma grocer put two baskets on a folding frame with wheels.",
+     "spoken": "In nineteen thirty-seven, an Oklahoma grocer put two baskets on a folding frame with wheels.",
+     "hero": "card: the shopping cart, Oklahoma City",
+     "typed": "1937 · OKLAHOMA CITY · THE SHOPPING CART"
+    },
+    {
+     "id": 17,
+     "text": "In 1956, outside Minneapolis, Southdale opened: the first fully enclosed shopping mall.",
+     "spoken": "In nineteen fifty-six, outside Minneapolis, Southdale opened: the first fully enclosed shopping mall.",
+     "hero": "pin at Edina; card for Southdale",
+     "typed": "EDINA, MINN. · 1956"
+    },
+    {
+     "id": 18,
+     "text": "And in 1962, Walmart, Kmart and Target all opened their first stores. Same year.",
+     "spoken": "And in nineteen sixty-two, Walmart, Kmart and Target all opened their first stores. Same year.",
+     "hero": "three cards slam down in a row, 1962 big above",
+     "typed": "1962 · ROGERS, ARK. · GARDEN CITY, MICH. · ROSEVILLE, MINN.",
+     "gap_after": 0.9
+    }
+   ]
+  },
+  {
+   "take": "T05_scan_click",
+   "lines": [
+    {
+     "id": 19,
+     "text": "June 26th, 1974. Troy, Ohio. A cashier scans a pack of chewing gum.",
+     "spoken": "June twenty-sixth, nineteen seventy-four. Troy, Ohio. A cashier scans a pack of chewing gum.",
+     "hero": "pin on Troy; barcode card",
+     "typed": "JUNE 26, 1974 · TROY, OHIO"
+    },
+    {
+     "id": 20,
+     "text": "It is the first retail barcode ever read at a checkout.",
+     "spoken": "It is the first retail barcode ever read at a checkout.",
+     "hero": "red scan line sweeps across the barcode",
+     "typed": "67¢ · 8:01 A.M."
+    },
+    {
+     "id": 21,
+     "text": "Twenty years later, a man in Philadelphia buys a Sting CD over the internet.",
+     "spoken": "Twenty years later, a man in Philadelphia buys a Sting CD over the internet.",
+     "hero": "card: the NetMarket order",
+     "typed": "AUGUST 11, 1994 · NETMARKET"
+    },
+    {
+     "id": 22,
+     "text": "Twelve dollars and forty-eight cents, his card number encrypted.",
+     "spoken": "Twelve dollars and forty-eight cents, his card number encrypted.",
+     "hero": "counter rolls to $12.48",
+     "typed": "$12.48"
+    },
+    {
+     "id": 23,
+     "text": "A year later, an online bookstore called Amazon opens for business.",
+     "spoken": "A year later, an online bookstore called Amazon opens for business.",
+     "hero": "card: July 1995, Seattle",
+     "typed": "JULY 1995 · SEATTLE",
+     "gap_after": 0.9
+    }
+   ]
+  },
+  {
+   "take": "T06_close",
+   "lines": [
+    {
+     "id": 24,
+     "text": "Today, about one dollar in six spent in American stores is spent online.",
+     "spoken": "Today, about one dollar in six spent in American stores is spent online.",
+     "hero": "big 1 IN 6 with a caption",
+     "typed": "1 IN 6 · U.S. RETAIL SALES, 2025"
+    },
+    {
+     "id": 25,
+     "text": "From Trajan's arcades to the phone in your pocket, the store keeps moving.",
+     "spoken": "From Trajan's arcades to the phone in your pocket, the store keeps moving.",
+     "hero": "camera crosses back over the whole route, Rome to the present",
+     "typed": ""
+    },
+    {
+     "id": 26,
+     "text": "But the idea from Memphis still runs it. Let the customer choose.",
+     "spoken": "But the idea from Memphis still runs it. Let the customer choose.",
+     "hero": "final pull-back to the whole wall, landing near the Piggly Wiggly photo",
+     "typed": ""
+    }
+   ]
+  }
+ ],
+ "fact_notes": [
+  "Piggly Wiggly, the first self-service grocery store, was opened by Clarence Saunders at 79 Jefferson Avenue, Memphis, Tennessee, in September 1916 (commonly cited Sept 6 or Sept 11; date not shown on screen).",
+  "Saunders received U.S. Patent 1,242,872 'Self-serving store' on Oct 9, 1917 (Google Patents US1242872).",
+  "Trajan's Market, Rome, built about 100-110 AD by Apollodorus of Damascus; commonly described as about 150 shops and offices on several levels (thegeographicalcure.com; Culture Trip). Called 'the world's oldest shopping mall' by many popular sources; its exact function is debated, hence 'some call it'.",
+  "Grand Bazaar, Istanbul: construction began in the winter of 1455/56 under Mehmed II; commonly cited as about 4,000 shops today.",
+  "Le Bon Marché, Paris: Aristide Boucicaut became partner in 1852 and introduced fixed, marked prices, free entry without obligation to buy, and returns (commonly cited).",
+  "Montgomery Ward's first catalogue, Chicago, August 1872: a single 8x12 inch sheet listing 163 items (Chicago History Museum; WTTW). 1852 to 1872 is twenty years.",
+  "Shopping cart: Sylvan Goldman, Humpty Dumpty supermarkets, Oklahoma City, 1937; a folding frame on wheels holding two baskets.",
+  "Southdale Center, Edina, Minnesota (a suburb of Minneapolis), opened Oct 8, 1956, designed by Victor Gruen: the first fully enclosed, climate-controlled shopping mall in the US.",
+  "1962: first Kmart (Garden City, Michigan, March 1), first Target (Roseville, Minnesota, May 1), first Walmart (Rogers, Arkansas, July 2).",
+  "First UPC scan: June 26, 1974, Marsh Supermarket, Troy, Ohio, a ten-pack of Wrigley's Juicy Fruit gum, rang up 67 cents; commonly cited 8:01 a.m. (one source says 8:06). Cashier Sharon Buchanan, shopper Clyde Dawson (ideastream / WYSO; History.com).",
+  "Aug 11, 1994: NetMarket (Nashua, N.H., Dan Kohn) sold Sting's 'Ten Summoner's Tales' CD to Phil Brandenberger of Philadelphia for $12.48 plus shipping, paid by encrypted credit card; reported by the New York Times Aug 12, 1994. Widely cited as the first secure online retail purchase (some dispute). 1974 to 1994 is twenty years.",
+  "Amazon.com opened for business in July 1995 (July 16 commonly cited) as an online bookstore, Seattle (Bellevue garage origin).",
+  "U.S. Census Bureau: e-commerce was about 16.2-16.6% of total U.S. retail sales in each quarter of 2025 (seasonally adjusted) = about one dollar in six."
+ ]
+}

@@ -1,0 +1,242 @@
+{
+  "total_duration": 123.221,
+  "lead_in": 0.9,
+  "tail_out": 3.0,
+  "tempo": 1.0686,
+  "segments": [
+    {
+      "id": 1,
+      "scene": "T01_cold_open",
+      "caption": "Memphis, Tennessee. 1916.",
+      "vo": "Memphis, Tennessee. Nineteen sixteen.",
+      "start": 0.9,
+      "end": 3.075,
+      "duration": 2.175
+    },
+    {
+      "id": 2,
+      "scene": "T01_cold_open",
+      "caption": "A grocer named Clarence Saunders opens a store where no clerk fetches your goods.",
+      "vo": "A grocer named Clarence Saunders opens a store where no clerk fetches your goods.",
+      "start": 3.525,
+      "end": 7.816,
+      "duration": 4.292
+    },
+    {
+      "id": 3,
+      "scene": "T01_cold_open",
+      "caption": "Shoppers take a basket, walk the aisles, and choose for themselves.",
+      "vo": "Shoppers take a basket, walk the aisles, and choose for themselves.",
+      "start": 8.266,
+      "end": 11.818,
+      "duration": 3.551
+    },
+    {
+      "id": 4,
+      "scene": "T01_cold_open",
+      "caption": "It sounds ordinary now. It took thousands of years to get here.",
+      "vo": "It sounds ordinary now. It took thousands of years to get here.",
+      "start": 12.268,
+      "end": 16.349,
+      "duration": 4.081
+    },
+    {
+      "id": 5,
+      "scene": "T02_markets",
+      "caption": "The story starts in Rome, around the year 110.",
+      "vo": "The story starts in Rome, around the year one hundred and ten.",
+      "start": 17.549,
+      "end": 20.283,
+      "duration": 2.734
+    },
+    {
+      "id": 6,
+      "scene": "T02_markets",
+      "caption": "Emperor Trajan's market held about 150 shops and offices, in curving halls of brick.",
+      "vo": "Emperor Trajan's market held about a hundred and fifty shops and offices, in curving halls of brick.",
+      "start": 20.733,
+      "end": 25.599,
+      "duration": 4.866
+    },
+    {
+      "id": 7,
+      "scene": "T02_markets",
+      "caption": "Some call it the world's first shopping mall.",
+      "vo": "Some call it the world's first shopping mall.",
+      "start": 26.049,
+      "end": 27.57,
+      "duration": 1.521
+    },
+    {
+      "id": 8,
+      "scene": "T02_markets",
+      "caption": "In 1455, the Ottomans began a covered market in Istanbul.",
+      "vo": "In fourteen fifty-five, the Ottomans began a covered market in Istanbul.",
+      "start": 28.02,
+      "end": 31.91,
+      "duration": 3.89
+    },
+    {
+      "id": 9,
+      "scene": "T02_markets",
+      "caption": "The Grand Bazaar grew to about four thousand shops. It still trades today.",
+      "vo": "The Grand Bazaar grew to about four thousand shops. It still trades today.",
+      "start": 32.36,
+      "end": 36.714,
+      "duration": 4.355
+    },
+    {
+      "id": 10,
+      "scene": "T03_paris_catalogue",
+      "caption": "In 1852, a Paris shopkeeper named Aristide Boucicaut rewrote the rules.",
+      "vo": "In eighteen fifty-two, a Paris shopkeeper named Aristide Boucicaut rewrote the rules.",
+      "start": 37.614,
+      "end": 42.52,
+      "duration": 4.906
+    },
+    {
+      "id": 11,
+      "scene": "T03_paris_catalogue",
+      "caption": "At Le Bon March\u00e9, every price was fixed and marked. No haggling.",
+      "vo": "At Le Bon March\u00e9, every price was fixed and marked. No haggling.",
+      "start": 42.97,
+      "end": 47.072,
+      "duration": 4.102
+    },
+    {
+      "id": 12,
+      "scene": "T03_paris_catalogue",
+      "caption": "Anyone could walk in just to look. The department store was born.",
+      "vo": "Anyone could walk in just to look. The department store was born.",
+      "start": 47.522,
+      "end": 50.847,
+      "duration": 3.325
+    },
+    {
+      "id": 13,
+      "scene": "T03_paris_catalogue",
+      "caption": "Twenty years later, in Chicago, Aaron Montgomery Ward mailed a single sheet listing 163 items.",
+      "vo": "Twenty years later, in Chicago, Aaron Montgomery Ward mailed a single sheet listing a hundred and sixty-three items.",
+      "start": 51.297,
+      "end": 57.32,
+      "duration": 6.023
+    },
+    {
+      "id": 14,
+      "scene": "T03_paris_catalogue",
+      "caption": "The mail-order catalogue carried the store to every farmhouse with a mailbox.",
+      "vo": "The mail-order catalogue carried the store to every farmhouse with a mailbox.",
+      "start": 57.77,
+      "end": 61.519,
+      "duration": 3.749
+    },
+    {
+      "id": 15,
+      "scene": "T04_self_service",
+      "caption": "Then, in Memphis, Saunders let the customer do the choosing. In 1917, he patented it.",
+      "vo": "Then, in Memphis, Saunders let the customer do the choosing. In nineteen seventeen, he patented it.",
+      "start": 62.419,
+      "end": 68.041,
+      "duration": 5.621
+    },
+    {
+      "id": 16,
+      "scene": "T04_self_service",
+      "caption": "In 1937, an Oklahoma grocer put two baskets on a folding frame with wheels.",
+      "vo": "In nineteen thirty-seven, an Oklahoma grocer put two baskets on a folding frame with wheels.",
+      "start": 68.491,
+      "end": 73.618,
+      "duration": 5.127
+    },
+    {
+      "id": 17,
+      "scene": "T04_self_service",
+      "caption": "In 1956, outside Minneapolis, Southdale opened: the first fully enclosed shopping mall.",
+      "vo": "In nineteen fifty-six, outside Minneapolis, Southdale opened: the first fully enclosed shopping mall.",
+      "start": 74.068,
+      "end": 79.324,
+      "duration": 5.256
+    },
+    {
+      "id": 18,
+      "scene": "T04_self_service",
+      "caption": "And in 1962, Walmart, Kmart and Target all opened their first stores. Same year.",
+      "vo": "And in nineteen sixty-two, Walmart, Kmart and Target all opened their first stores. Same year.",
+      "start": 79.774,
+      "end": 86.089,
+      "duration": 6.314
+    },
+    {
+      "id": 19,
+      "scene": "T05_scan_click",
+      "caption": "June 26th, 1974. Troy, Ohio. A cashier scans a pack of chewing gum.",
+      "vo": "June twenty-sixth, nineteen seventy-four. Troy, Ohio. A cashier scans a pack of chewing gum.",
+      "start": 86.989,
+      "end": 92.403,
+      "duration": 5.415
+    },
+    {
+      "id": 20,
+      "scene": "T05_scan_click",
+      "caption": "It is the first retail barcode ever read at a checkout.",
+      "vo": "It is the first retail barcode ever read at a checkout.",
+      "start": 92.853,
+      "end": 95.287,
+      "duration": 2.434
+    },
+    {
+      "id": 21,
+      "scene": "T05_scan_click",
+      "caption": "Twenty years later, a man in Philadelphia buys a Sting CD over the internet.",
+      "vo": "Twenty years later, a man in Philadelphia buys a Sting CD over the internet.",
+      "start": 95.737,
+      "end": 99.376,
+      "duration": 3.639
+    },
+    {
+      "id": 22,
+      "scene": "T05_scan_click",
+      "caption": "Twelve dollars and forty-eight cents, his card number encrypted.",
+      "vo": "Twelve dollars and forty-eight cents, his card number encrypted.",
+      "start": 99.826,
+      "end": 102.615,
+      "duration": 2.789
+    },
+    {
+      "id": 23,
+      "scene": "T05_scan_click",
+      "caption": "A year later, an online bookstore called Amazon opens for business.",
+      "vo": "A year later, an online bookstore called Amazon opens for business.",
+      "start": 103.065,
+      "end": 106.626,
+      "duration": 3.56
+    },
+    {
+      "id": 24,
+      "scene": "T06_close",
+      "caption": "Today, about one dollar in six spent in American stores is spent online.",
+      "vo": "Today, about one dollar in six spent in American stores is spent online.",
+      "start": 107.526,
+      "end": 111.759,
+      "duration": 4.233
+    },
+    {
+      "id": 25,
+      "scene": "T06_close",
+      "caption": "From Trajan's arcades to the phone in your pocket, the store keeps moving.",
+      "vo": "From Trajan's arcades to the phone in your pocket, the store keeps moving.",
+      "start": 112.209,
+      "end": 115.821,
+      "duration": 3.612
+    },
+    {
+      "id": 26,
+      "scene": "T06_close",
+      "caption": "But the idea from Memphis still runs it. Let the customer choose.",
+      "vo": "But the idea from Memphis still runs it. Let the customer choose.",
+      "start": 116.271,
+      "end": 120.221,
+      "duration": 3.95
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+# IDE
+.idea/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Rendered film outputs — the MP4s are hundreds of MB (too large for GitHub),
+# so they stay local. Re-render any time with the cinematic-film scripts.
+# Only the small review sheets, SRT and YouTube notes are kept.
+retail-history/out/*
+!retail-history/out/*.jpg
+!retail-history/out/*.srt
+!retail-history/out/*.md
+*.log
